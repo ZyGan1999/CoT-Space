@@ -1,8 +1,5 @@
 <h1 style="text-align: center;">COT-SPACE: A THEORETICAL FRAMEWORK FOR INTERNAL SLOW-THINKING VIA REINFORCEMENT LEARNING</h1>
 
-## Paper Link:
-[https://arxiv.org/pdf/2509.04027](https://arxiv.org/pdf/2509.04027)
-
 ## Quickstart
 
 ### Installation
@@ -46,15 +43,4 @@ Take GRPO as an example:
 ```
 cd verl
 bash my_scripts/run_grpo.sh
-```
-
-## Citation
-If you find the paper helpful, please cite:
-```
-@article{gan2025cotsapce,
-  title   = {COT-SPACE: A THEORETICAL FRAMEWORK FOR INTERNAL SLOW-THINKING VIA REINFORCEMENT LEARNING},
-  author  = {Zeyu Gan, Hao Yi, Yong Liu},
-  year    = {2025},
-  journal = {arXiv preprint arXiv: 2509.04027}
-}
 ```
