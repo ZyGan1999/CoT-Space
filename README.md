@@ -10,7 +10,6 @@ Please refer to [Verl](https://github.com/volcengine/verl?tab=readme-ov-file) "G
 ##### 2. Other requirements Installation
 ```
 pip install swanlab
-
 ```
 
 ##### 3. Update Configuration and run 
