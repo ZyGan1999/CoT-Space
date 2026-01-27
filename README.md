@@ -1,4 +1,4 @@
-<h1 style="text-align: center;">COT-SPACE: A THEORETICAL FRAMEWORK FOR INTERNAL SLOW-THINKING VIA REINFORCEMENT LEARNING</h1>
+<h1 style="text-align: center;">CoT-Space: A Theoretical Framework for Reasoning-Level Test-Time Scaling in Large Language Models</h1>
 
 ## Quickstart
 
